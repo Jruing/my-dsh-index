@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Jruing's DSH Market",
+    "zh": "Jruing 的插件市场"
+  },
+  "plugins": [
+    {
+      "name": "dsh-brand",
+      "title": "DSH Brand",
+      "description": "方便魔改作者轻量化自定义商标 / Lightweight custom branding for authors.",
+      "icon": "icons/dsh-brand.svg",
+      "author": "Jruing",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798079732,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jruing/dsh-brand.git",
+            "commit": "ef71bd533b4cd7230af3688ad8a5d10e7b19f142"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-genui",
+      "title": "DSH GenUI",
+      "description": "DeepSeek Harness 的 GenUI：通过 dsh-ui 栅格在助手回复中内联呈现的交互式 UI 组件——布局、图表、图形、表单、测验、mermaid、3D 场景，以及可以回传给模型的操作事件循环。",
+      "icon": "icons/dsh-genui.svg",
+      "author": "Jruing",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798050484,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jruing/dsh-genui.git",
+            "commit": "2ad51cbce83a8168ec3266107b3bc16da110cb9b"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-alpha.1"
+          }
+        }
+      ]
+    }
+  ]
+}
