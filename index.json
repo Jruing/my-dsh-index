@@ -42,7 +42,7 @@
             "commit": "2ad51cbce83a8168ec3266107b3bc16da110cb9b"
           },
           "engines": {
-            "dsh": ">=0.4.0-alpha.1"
+            "dsh": ">=0.3.0-alpha.1"
           }
         }
       ]
